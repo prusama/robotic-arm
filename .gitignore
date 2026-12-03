@@ -1,0 +1,11 @@
+.pio/
+.vscode/
+build/
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.lst
+*.log
+__pycache__/
