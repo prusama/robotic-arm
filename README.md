@@ -22,3 +22,5 @@ defined.
 - KiCad for hardware design
 
 See `AGENTS.md` before making implementation changes.
+The default hardware programming procedure is documented in
+`docs/programming.md`.

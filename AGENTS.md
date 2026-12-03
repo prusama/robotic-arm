@@ -13,6 +13,8 @@
 - Every movement command must pass through configured mechanical limits.
 - Startup, reset, and communication loss must not cause uncontrolled movement.
 - Do not change pin or timer assignments without updating the hardware documents.
+- Do not add or execute fuse writes without documented values and explicit review.
+- Routine programming must write application flash only.
 - Hardware-dependent changes must include a bench-test procedure.
 
 ## C conventions
